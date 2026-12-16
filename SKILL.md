@@ -5,6 +5,6 @@ description: "QA test skill whose SKILL.md sits at the repository root. Use when
 
 # qa-root-skill
 
-Version marker: QA-ROOT-V1
+Version marker: QA-ROOT-V2
 
 When asked, run scripts/extract.py and read references/guide.md.
