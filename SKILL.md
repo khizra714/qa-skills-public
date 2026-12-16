@@ -5,7 +5,7 @@ description: "UPDATED DESCRIPTION G13 - use when asked to test description sync 
 
 # qa-root-skill
 
-Version marker: QA-ROOT-V9-DESC
+Version marker: QA-ROOT-V10-DESC
 
 When asked, run scripts/extract.py and read references/guide.md.
 
