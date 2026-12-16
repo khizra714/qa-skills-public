@@ -1,11 +1,11 @@
 ---
-name: qa-root-skill
+name: qa-root-skill-renamed
 description: "QA test skill whose SKILL.md sits at the repository root. Use when asked to test GitHub import."
 ---
 
 # qa-root-skill
 
-Version marker: QA-ROOT-V6-WARN
+Version marker: QA-ROOT-V7-RENAMED
 
 When asked, run scripts/extract.py and read references/guide.md.
 
