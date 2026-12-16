@@ -5,7 +5,7 @@ description: ""
 
 # qa-root-skill
 
-Version marker: QA-ROOT-V10-DESC
+Version marker: QA-ROOT-NODESC
 
 When asked, run scripts/extract.py and read references/guide.md.
 
