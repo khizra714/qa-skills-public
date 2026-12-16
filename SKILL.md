@@ -1,6 +1,6 @@
 ---
 name: qa-root-skill
-description: "UPDATED DESCRIPTION G13 - use when asked to test description sync from GitHub."
+description: ""
 ---
 
 # qa-root-skill
