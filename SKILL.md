@@ -1,11 +1,10 @@
 ---
 name: qa-root-skill
-description: "UPDATED DESCRIPTION G13 - use when asked to test description sync from GitHub."
 ---
 
 # qa-root-skill
 
-Version marker: QA-ROOT-NODESC
+Version marker: QA-ROOT-RT1-NODESC
 
 When asked, run scripts/extract.py and read references/guide.md.
 
